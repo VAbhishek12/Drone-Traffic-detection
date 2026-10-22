@@ -1,0 +1,22 @@
+# Datasets (download separately — see data/README.md)
+data/*
+!data/README.md
+
+# Model weights / checkpoints
+*.pt
+*.pth
+*.safetensors
+
+# Webapp runtime output
+webapp/code/*/outputs/
+webapp/code/*/__pycache__/
+webapp/code/*/.cache/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

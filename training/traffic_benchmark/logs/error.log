@@ -1,0 +1,2 @@
+ERROR: Unable to locate a modulefile for 'cuda/12.4'
+slurmstepd: error: *** JOB 2608041 ON computenode CANCELLED AT 2026-04-15T12:33:30 ***

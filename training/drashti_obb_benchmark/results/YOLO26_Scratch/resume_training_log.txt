@@ -1,0 +1,7 @@
+DRASHTI YOLO26s-OBB Resume Training
+Checkpoint : runs/obb/DRASHTI_YOLO26_Scratch/weights/last.pt
+Resume Time: 7h 22m 59s
+mAP50      : 0.9913
+mAP50-95   : 0.9691
+Precision  : 0.9888
+Recall     : 0.9908

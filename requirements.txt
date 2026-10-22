@@ -1,0 +1,27 @@
+# Core training/inference
+ultralytics>=8.4.31
+torch>=2.5.1
+opencv-python>=4.9
+numpy
+pandas
+matplotlib
+
+# Webapp (demo + LLM_VLM + New_folder stacks)
+gradio>=4.0
+
+# Webapp (Streamlit stack)
+streamlit>=1.30
+streamlit-folium
+folium
+
+# Reporting
+fpdf2
+reportlab
+
+# VLM/LLM backends used by the webapp
+google-generativeai
+requests
+
+# Self-supervised pretraining (drashti_obb_benchmark/code/byol.PY)
+# torch and torchvision already covered above; add torchvision explicitly:
+torchvision

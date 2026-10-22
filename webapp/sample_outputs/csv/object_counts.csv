@@ -1,0 +1,4 @@
+Model,Motorcycle,Car,E-rickshaw,Tractor-trolley,Cycle-rickshaw,Bicycle,Auto-rickshaw,Truck,Bus,Pedestrian
+YOLOv8,3022,7075,78,468,195,17,240,1634,1200,0
+YOLOv11,1364,5724,58,453,16,45,43,1250,749,0
+YOLOv26,7137,9093,35,92,2,25,115,2714,1497,13

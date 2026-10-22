@@ -1,0 +1,19 @@
+path: /data/
+
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 10
+
+names:
+  - Auto-rickshaw
+  - Bicycle
+  - Bus
+  - Car
+  - Cycle-rickshaw
+  - E-rickshaw
+  - Motorcycle
+  - Pedestrian
+  - Tractor-trolley
+  - Truck
