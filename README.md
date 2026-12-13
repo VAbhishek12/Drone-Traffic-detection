@@ -1,3 +1,5 @@
+![Drone Road Watch](assets/banner.svg)
+
 # Drone-Based Road Asset & Vehicle Detection System
 
 
